@@ -1,1 +1,1 @@
-Welcome to the seb39_main_059 wiki!
+냥빌리지(cat village) Wiki 페이지
